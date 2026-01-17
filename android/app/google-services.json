@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "305364637295",
+    "project_id": "aezakmi-c69d7",
+    "storage_bucket": "aezakmi-c69d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:305364637295:android:8664370ba1da7ebebb9f9a",
+        "android_client_info": {
+          "package_name": "com.example.aezakmi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiWl45kjZyee5o9neL1TWeQMvsA2GFIXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
